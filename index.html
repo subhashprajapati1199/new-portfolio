@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- ---------------Navbar---------------- -->
+
+  <header class="header">
+    <h1 class="logo">Subhash</h1>
+
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hamburger Icon -->
+    <div class="menu-icon" id="menu-icon">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+
+
+
+
+
+  <!------------------ Home Section------------------ -->
+
+
+  <section id="home" class="home">
+    <div class="home-container">
+
+      <div class="first-column">
+        <div class="home-text">
+
+          <p class="hello">Hello It's Me</p>
+          <h1 class="name">Subhash <span>Prajapati</span></h1>
+          <h1 class="typer">And I'm a <span id="typer"></span></h1>
+
+          <p class="info-personal">
+            I am a passionate Fullstack Web Developer with a strong foundation in both frontend and backend technologies.
+            I specialize in building responsive and modern web interfaces using HTML, CSS, and JavaScript, and I have
+            hands-on experience with popular frameworks like React and Node.js.
+          </p>
+
+          <!-- 🔗 Social Media Icons -->
+          <div class="social-icons">
+            <a href="https://github.com/Rohit-Prajapati032" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/subhash-prajapati032/" target="_blank"><i
+                class="fab fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/@SUBHCODEING" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="mailto:subhashprajapati1199@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+
+          <button class="hire-btn" onclick="scrollToContact()">Hire Me</button>
+
+        </div>
+      </div>
+
+      <div class="second-column">
+        <div class="home-image">
+          <img src="images/subhash photo.jpg" alt="Subhash Photo">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+  <!-------------- About------------- -->
+
+  <section class="about" id="about">
+    <div class="about-container">
+
+      <div class="about-image">
+        <img src="images/subhash photo.jpg" alt="About Image">
+      </div>
+
+      <div class="about-content">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <h3>Full-stack Developer & Student</h3>
+
+        <p>
+          Hello! I’m <strong>Subhash Prajapati</strong>, a passionate web developer
+          and BCA last Year student. I love creating modern, responsive and user-friendly
+          websites using Fullstack Technologies.
+        </p>
+
+        <p>
+          Currently, I am focusing on improving my frontend skills and building
+          real-world projects to grow as a full-stack developer.
+        </p>
+
+        <div class="about-info">
+          <div><span>Name:</span> Subhash Prajapati</div>
+          <div><span>Degree:</span> BCA</div>
+          <div><span>Skills:</span> HTML, CSS, JS, React.js, <span id="more-stack"
+              onclick="scrollToSKill()">More..</span></div>
+          <div><span>Freelance:</span> Available</div>
+        </div>
+
+        <button class="hire-btn" onclick="scrollToContact()">Hire Me</button>
+        <button class="hire-btn resume-btn" onclick="scrollToContact()">Resume Download</button>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!--------------------------- Skills-------------------------------- -->
+
+
+  <section id="skills">
+    <div class="skills-container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-cards">
+
+        <!-- Skill Card 1 -->
+        <div class="skill-card">
+          <h3>HTML</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 98%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 2 -->
+        <div class="skill-card">
+          <h3>CSS</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 95%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 3 -->
+        <div class="skill-card">
+          <h3>Bootstrap 5</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 4 -->
+        <div class="skill-card">
+          <h3>Tailwind CSS</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 5 -->
+        <div class="skill-card">
+          <h3>Material UI</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 70%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 6 -->
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 7 -->
+        <div class="skill-card">
+          <h3>React</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 8 -->
+        <div class="skill-card">
+          <h3>Jod</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 9 -->
+        <div class="skill-card">
+          <h3>Zustand</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+        <!-- Skill Card 10 -->
+        <div class="skill-card">
+          <h3>Git & Github</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+        <!-- Skill Card 11 -->
+        <div class="skill-card">
+          <h3>TypeScript</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+        <!-- Skill Card 12 -->
+        <div class="skill-card">
+          <h3>Node.js</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+
+        <!-- Skill Card 13 -->
+        <div class="skill-card">
+          <h3>Express.js</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+
+        <!-- Skill Card 14 -->
+        <div class="skill-card">
+          <h3>MongoDB</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+        <!-- Skill Card 15 -->
+        <div class="skill-card">
+          <h3>Next.js</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+
+
+        <!-- Skill Card 16 -->
+        <div class="skill-card">
+          <h3>Ejs Template</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill Card 17 -->
+        <div class="skill-card">
+          <h3 class="hire-btn resume-btn">Coming Soon </h3>
+
+          <!-- <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div> -->
+        </div>
+
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ----------------Projects--------------------- -->
+
+  <section class="projects-section" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.cyYi5jbMN5Y_DfQMoL8SkQHaEr?pid=Api&P=0&h=180" class="project-img">
+        <div class="project-content">
+          <h3>Coffee Delight</h3>
+          <div class="project-description">
+            <p>Designed and developed a modern Coffee Delight website with a clean and attractive user interface.</p>
+            <p>Fully responsive layout optimized for mobile, tablet, laptop, and desktop devices.</p>
+            <p>Implemented a modern UI using HTML5, CSS3, and advanced layout techniques.</p>
+            <p>Created a responsive navigation bar with hamburger menu using JavaScript.</p>
+            <p>Smooth open and close animation for mobile navigation menu.</p>
+            <p>Used CSS Flexbox and Grid for structured and flexible layouts.</p>
+            <p>Attractive hero section showcasing coffee products and brand identity.</p>
+            <p>Designed product sections to display coffee items with images and descriptions.</p>
+            <p>Interactive buttons and hover effects for better user experience.</p>
+            <p>Optimized UI components for fast loading and smooth performance.</p>
+            <p>Cross-browser compatibility ensured for Chrome, Firefox, and Edge.</p>
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/Coffee-Delight/" target="_blank" class="btn live">Live
+              Demo</a>
+            <a href="https://github.com/subhashprajapati1199/Coffee-Delight/blob/main/index.html"
+              class="btn github" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card">
+        <img
+          src="https://media.istockphoto.com/id/1746104990/vector/3d-paper-clipboard-task-management-todo-check-list.jpg?s=612x612&w=0&k=20&c=o-7iI3IMEaBTS0oWZHG-YVgwcpEf8YlLdJB0qnJKMGU="
+          class="project-img">
+        <div class="project-content">
+          <h3>Todo List</h3>
+          <div class="project-description">
+            <p>Developed a dynamic To-Do List application to manage daily tasks efficiently.</p>
+            <p>Users can add new tasks with a specific date for better task planning.</p>
+            <p>Implemented localStorage to save tasks permanently in the browser.</p>
+            <p>Tasks remain saved even after page refresh or browser restart.</p>
+            <p>Provided an Add button to insert new tasks into the list.</p>
+            <p>Edit button allows users to update task title and date.</p>
+            <p>Delete button enables users to remove tasks easily.</p>
+            <p>Completed tasks can be managed separately for better organization.</p>
+            <p>Clean and simple user interface for easy usability.</p>
+            <p>Responsive design works smoothly on mobile, tablet, and desktop devices.</p>
+            <p>Used JavaScript DOM manipulation for dynamic task rendering.</p>
+            <p>Implemented event listeners for add, edit, and delete actions.</p>
+            <p>Date handling improves task scheduling and time management.</p>
+            <p>Optimized code for better performance and readability.</p>
+            <p>Form validation prevents empty task submission.</p>
+            <p>User-friendly layout improves overall user experience.</p>
+            <p>Project demonstrates practical use of JavaScript logic.</p>
+            <p>Follows best practices of frontend development.</p>
+            <p>This project strengthened understanding of localStorage and CRUD operations.</p>
+            <p>Ideal beginner-to-intermediate level JavaScript project.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/todoList/"  target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/subhashprajapati1199/todoList/blob/main/index.html"
+              class="btn github" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+        <img
+          src="https://s.tmimgcdn.com/scr/800x500/255800/restfood-restaurant-one-page-html5-website-template_255812-original.png"
+          class="project-img">
+        <div class="project-content">
+          <h3>Restaurant Website</h3>
+          <div class="project-description">
+            <p>Designed and developed a modern restaurant website user interface.</p>
+            <p>Created a fully responsive layout compatible with mobile, tablet, and desktop devices.</p>
+            <p>Used HTML5 and CSS3 to build a clean and visually appealing design.</p>
+            <p>Implemented a modern navigation bar with smooth scrolling.</p>
+            <p>Designed an attractive hero section highlighting restaurant branding.</p>
+            <p>Menu section displays food items with images, prices, and descriptions.</p>
+            <p>Special offers and featured dishes section included.</p>
+            <p>Responsive food gallery showcasing high-quality images.</p>
+            <p>Call-to-action buttons for table booking and online orders.</p>
+            <p>Contact section with address, phone number, and map integration.</p>
+            <p>Footer section with social media links.</p>
+            <p>Used CSS Flexbox and Grid for flexible layouts.</p>
+            <p>Implemented hover effects and transitions for better user experience.</p>
+            <p>Clean and structured code for easy maintenance.</p>
+            <p>Optimized UI for fast loading and smooth performance.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>Focused on user-friendly navigation and accessibility.</p>
+            <p>Followed modern UI/UX design principles.</p>
+            <p>This project improved my frontend design skills.</p>
+            <p>Suitable for cafes and restaurant business websites.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/Restaurant-Website/" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/subhashprajapati1199/Restaurant-Website/blob/main/index.html"
+              class="btn github" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrjbCJACzGX_GdZxgZWTk5KNGF0Cf1X1y7Xw&s"
+          class="project-img">
+        <div class="project-content">
+          <h3>E-Commerce</h3>
+          <div class="project-description">
+            <p>Designed a modern e-commerce website user interface using only HTML and CSS.</p>
+            <p>Created a fully responsive layout compatible with mobile, tablet, and desktop devices.</p>
+            <p>Developed a clean and professional homepage layout.</p>
+            <p>Designed product listing sections with visually appealing product cards.</p>
+            <p>Product cards display product image, name, price, and rating.</p>
+            <p>Structured product grid layout using CSS Grid.</p>
+            <p>Used CSS Flexbox for navigation and layout alignment.</p>
+            <p>Implemented a responsive header and navigation bar.</p>
+            <p>Designed product category sections for better browsing experience.</p>
+            <p>Added hover effects and transitions to enhance user interaction.</p>
+            <p>Designed a clean shopping cart UI layout.</p>
+            <p>Created a checkout page UI with proper form layout.</p>
+            <p>Used modern color palette and typography.</p>
+            <p>Focused on spacing, alignment, and visual hierarchy.</p>
+            <p>Ensured consistent design across all pages.</p>
+            <p>Optimized UI for fast loading performance.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>Followed modern UI/UX design principles.</p>
+            <p>This project demonstrates strong frontend UI design skills.</p>
+            <p>Suitable for online store and shopping websites.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>JavaScript</span><span>API</span><span>CSS</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/E-Commerce/" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/subhashprajapati1199/E-Commerce/blob/main/index.html"
+              class="btn github" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 5 -->
+      <div class="project-card">
+        <img
+          src="https://play-lh.googleusercontent.com/GdXjVGXQ90eVNpb1VoXWGT3pff2M9oe3yDdYGIsde7W9h3s2S6FDLfo1uO-gljBZ1QXO"
+          class="project-img">
+        <div class="project-content">
+          <h3>Weather App</h3>
+          <div class="project-description">
+            <p>Developed a dynamic weather application using HTML, CSS, and JavaScript.</p>
+            <p>Integrated a real-time Weather API to fetch live weather data.</p>
+            <p>Users can search weather details by entering city name.</p>
+            <p>Displays current temperature, weather condition, humidity, and wind speed.</p>
+            <p>Implemented asynchronous API calls using JavaScript fetch method.</p>
+            <p>Handled API responses and errors effectively.</p>
+            <p>Dynamic UI updates based on fetched weather data.</p>
+            <p>Responsive design works smoothly on mobile, tablet, and desktop devices.</p>
+            <p>Modern and clean user interface for better user experience.</p>
+            <p>Weather icons change dynamically according to weather conditions.</p>
+            <p>Implemented loading and error states for better usability.</p>
+            <p>Used JavaScript DOM manipulation to update UI elements.</p>
+            <p>Optimized API calls for performance.</p>
+            <p>Search input validation to prevent empty requests.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>Clean and structured code for easy maintenance.</p>
+            <p>Used modular JavaScript functions.</p>
+            <p>Followed best practices of frontend development.</p>
+            <p>This project demonstrates practical use of APIs and JavaScript logic.</p>
+            <p>Ideal project for learning real-time data handling.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Weather-App/" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Weather-App" target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 6 -->
+      <div class="project-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.BTLUoMJKQVMkKPjdNTRxyAHaHa?pid=Api&P=0&h=180" class="project-img">
+        <div class="project-content">
+          <h3>Video Gallery</h3>
+          <div class="project-description">
+            <p>Developed a dynamic video gallery application using HTML, CSS, and JavaScript.</p>
+            <p>Integrated a video API to fetch and display videos dynamically.</p>
+            <p>Videos are loaded in real time based on API response.</p>
+            <p>Implemented search functionality to find videos using keywords.</p>
+            <p>Displayed video thumbnails, titles, and descriptions.</p>
+            <p>Users can play videos by clicking on thumbnails.</p>
+            <p>Used JavaScript fetch API for asynchronous data handling.</p>
+            <p>Handled API responses and error states gracefully.</p>
+            <p>Dynamic rendering of video cards using DOM manipulation.</p>
+            <p>Responsive grid layout works across all screen sizes.</p>
+            <p>Embedded video player for seamless playback.</p>
+            <p>Implemented pagination or load more functionality.</p>
+            <p>Optimized API calls for better performance.</p>
+            <p>Clean and modern user interface for better user experience.</p>
+            <p>Used CSS Grid and Flexbox for structured layout.</p>
+            <p>Ensured cross-browser compatibility.</p>
+            <p>Structured code using reusable functions.</p>
+            <p>Followed best practices of frontend development.</p>
+            <p>This project demonstrates real-world API integration skills.</p>
+            <p>Suitable for video streaming, tutorials, and media platforms.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Video-Gallery/" target="_blank" class="btn live">Live Demo</a>
+            <a href="ttps://github.com/Rohit-Prajapati032/New-Video-Gallery" target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 7 -->
+      <div class="project-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.UobktAL294bn6jvfVYCa9QHaEK?pid=Api&P=0&h=180" class="project-img">
+        <div class="project-content">
+          <h3>Currency Converter</h3>
+          <div class="project-description">
+            <p>Developed a currency converter application using HTML, CSS, and JavaScript.</p>
+            <p>Integrated a real-time currency exchange rate API.</p>
+            <p>Users can convert one currency into another instantly.</p>
+            <p>Implemented dynamic dropdowns for selecting source and target currencies.</p>
+            <p>Displayed live exchange rates based on API response.</p>
+            <p>Used JavaScript fetch API for asynchronous data fetching.</p>
+            <p>Handled API responses and error scenarios gracefully.</p>
+            <p>Real-time calculation of converted amount.</p>
+            <p>Responsive and user-friendly interface design.</p>
+            <p>Input validation to prevent invalid conversions.</p>
+            <p>Updated conversion results dynamically without page reload.</p>
+            <p>Optimized API calls for performance.</p>
+            <p>Clean and structured code for maintainability.</p>
+            <p>Used DOM manipulation to update UI elements.</p>
+            <p>Ensured smooth user interaction and usability.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>Followed best practices of frontend development.</p>
+            <p>This project demonstrates practical API integration skills.</p>
+            <p>Improved understanding of real-time data handling.</p>
+            <p>Suitable for finance and utility-based applications.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>JavaScript</span><span>Chart</span><span>CSS</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Currancy-Converter/" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Currancy-Converter" target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 8 -->
+      <div class="project-card">
+        <img src="https://85ideas.com/wp-content/uploads/2018/10/newspaper-free-template-1024x807.jpg"
+          class="project-img">
+        <div class="project-content">
+          <h3>News Portal</h3>
+          <div class="project-description">
+            <p>Developed a dynamic news portal application using HTML, CSS, and JavaScript.</p>
+            <p>Integrated a live News API to fetch the latest news articles.</p>
+            <p>Displayed real-time news based on different categories.</p>
+            <p>Users can browse news articles by category and topic.</p>
+            <p>Implemented search functionality to find news using keywords.</p>
+            <p>Fetched news data asynchronously using JavaScript fetch API.</p>
+            <p>Displayed news cards with title, image, description, and source.</p>
+            <p>Users can read full articles by clicking on the news card.</p>
+            <p>Responsive layout ensures smooth experience on all devices.</p>
+            <p>Modern and clean user interface for better readability.</p>
+            <p>Handled API response and error states gracefully.</p>
+            <p>Implemented pagination or load more functionality.</p>
+            <p>Optimized API calls for performance.</p>
+            <p>Used JavaScript DOM manipulation to update news dynamically.</p>
+            <p>Structured code using reusable functions.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>Followed best practices of frontend development.</p>
+            <p>This project demonstrates real-world API integration skills.</p>
+            <p>Improved understanding of handling live data.</p>
+            <p>Suitable for news and content-based platforms.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/Modern-News/" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/Rohit-Prajapati032/Modern-News"target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 9 -->
+      <div class="project-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.pc5oRgPb_NGcbUHK5OWYKQHaC7?pid=Api&P=0&h=180" class="project-img">
+        <div class="project-content">
+          <h3>Expense Tracker</h3>
+          <div class="project-description">
+            <p>Developed an expense tracker application using HTML, CSS, and JavaScript.</p>
+            <p>Implemented CRUD operations to manage daily expenses.</p>
+            <p>Users can add new income and expense entries.</p>
+            <p>Displayed expense list with amount, category, and date.</p>
+            <p>Edit functionality allows updating existing expense details.</p>
+            <p>Delete option enables removal of expenses from the list.</p>
+            <p>Used localStorage to store expense data persistently.</p>
+            <p>Data remains saved after page refresh or browser restart.</p>
+            <p>Automatically calculates total income, expenses, and balance.</p>
+            <p>Dynamic UI updates based on user actions.</p>
+            <p>Responsive design works across all screen sizes.</p>
+            <p>Used JavaScript DOM manipulation for real-time updates.</p>
+            <p>Input validation to prevent invalid entries.</p>
+            <p>Clean and user-friendly interface.</p>
+            <p>Optimized code structure for maintainability.</p>
+            <p>Used modular functions for CRUD operations.</p>
+            <p>Ensured smooth user experience.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>This project demonstrates practical use of CRUD concepts.</p>
+            <p>Suitable for personal finance and budgeting applications.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Expance-Tracker-App/#contact" target="_blank" class="btn live">Live
+              Demo</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Expance-Tracker-App" target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 10 -->
+      <div class="project-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.heGWsFSN26KY_os7Lnvm1gHaEK?pid=Api&P=0&h=180" class="project-img">
+        <div class="project-content">
+          <h3>Portfolio</h3>
+          <div class="project-description">
+            <p>Developed a modern personal portfolio website using React.js and CSS.</p>
+            <p>Created reusable React components for sections like About, Skills, Projects, and Contact.</p>
+            <p>Implemented responsive layout that works seamlessly on mobile, tablet, and desktop devices.</p>
+            <p>Designed a clean and attractive UI using CSS Flexbox, Grid, and modern color palette.</p>
+            <p>Projects section dynamically renders multiple projects with description, tech stack, and buttons.</p>
+            <p>Implemented smooth navigation using React Router for single-page experience.</p>
+            <p>Used state and props to manage dynamic content across components.</p>
+            <p>Integrated contact form with basic validation for user submissions.</p>
+            <p>Optimized components for performance and reusability.</p>
+            <p>Implemented modern UI/UX patterns for better user experience.</p>
+            <p>Responsive navigation bar with hamburger menu for mobile devices.</p>
+            <p>Added hover effects, transitions, and animations to improve visual appeal.</p>
+            <p>Clean folder structure following React best practices.</p>
+            <p>Used Git and GitHub for version control and deployment.</p>
+            <p>SEO friendly structure with proper section hierarchy.</p>
+            <p>Optimized images and assets for faster loading.</p>
+            <p>Cross-browser compatibility ensured.</p>
+            <p>This project demonstrates practical use of React.js for real-world websites.</p>
+            <p>Improved understanding of component-based architecture.</p>
+            <p>Ideal for showcasing skills, projects, and resume to clients or recruiters.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://subhash-portfolio-2.netlify.app/projects" class="btn live">Live Demo</a>
+            <a href="#" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- project 11   -->
+      <div class="project-card">
+        <img src="assets/productLog-img.png" class="project-img">
+        <div class="project-content">
+          <h3>ProductLog</h3>
+          <div class="project-description">
+            <p>Developed a dynamic Product Log Website using HTML, CSS, and JavaScript.</p>
+            <p>Product data is stored in a Google Sheet for easy management and updates.</p>
+            <p>The homepage fetches product data from the Google Sheet using API calls.</p>
+            <p>Displayed product cards dynamically on the homepage with image, name, and price.</p>
+            <p>Each product card is clickable and navigates to a dedicated Product Details Page.</p>
+            <p>The Product Details Page displays detailed information including name, description, price, and image.</p>
+            <p>Implemented dynamic rendering so that any update in Google Sheet reflects automatically on both homepage
+              and details page.</p>
+            <p>Used JavaScript fetch and asynchronous API calls to retrieve data in real-time.</p>
+            <p>Responsive design ensures smooth experience on mobile, tablet, and desktop devices.</p>
+            <p>Clean and structured product cards layout using CSS Grid and Flexbox.</p>
+            <p>Hover effects and transitions added to improve user interaction.</p>
+            <p>Product Details Page layout designed for readability and visual appeal.</p>
+            <p>Navigation from homepage to details page implemented using JavaScript and URL parameters.</p>
+            <p>Optimized performance for multiple products with dynamic rendering.</p>
+            <p>Handled API errors gracefully to avoid broken UI.</p>
+            <p>Cross-browser compatibility ensured for all modern browsers.</p>
+            <p>Structured and reusable code for maintainability.</p>
+            <p>Followed modern frontend development and UI/UX best practices.</p>
+            <p>This project demonstrates real-world dynamic content rendering and single product detail page creation.
+            </p>
+            <p>Ideal for inventory management, product showcase, and e-commerce style websites.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Excel APi</span>
+
+          </div>
+          <div class="project-buttons">
+            <a href="https://productlog.netlify.app/index.html" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/Rohit-Prajapati032/-New-ProductLog" target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- project 12   -->
+      <div class="project-card">
+        <img
+          src="https://cdn.shopify.com/s/files/1/0070/7032/articles/Header_7512ee53-c680-44d7-abc2-21ef61095558.png?v=1764713881"
+          class="project-img">
+        <div class="project-content">
+          <h3>Real E-Commerce</h3>
+          <div class="project-description">
+            <p>Developed a full-featured e-commerce web application using HTML, CSS, JavaScript, and MVC architecture.
+            </p>
+            <p>Products are dynamically fetched from a Product API and rendered on the homepage in real-time.</p>
+            <p>Implemented Add to Cart button for each product with live cart count displayed in the navbar.</p>
+            <p>Toast notifications alert the user when a product is successfully added to the cart.</p>
+            <p>Cart page displays all products added by the user with product name, image, price, and quantity.</p>
+            <p>CRUD operations implemented in cart page including remove button to delete products.</p>
+            <p>Users can log in and register using a secure form, with basic validation.</p>
+            <p>LocalStorage is used to persist user data and cart items across page reloads and sessions.</p>
+            <p>Implemented responsive design to ensure seamless user experience on mobile, tablet, and desktop.</p>
+            <p>Applied clean and modern UI using Flexbox, Grid, and CSS3 transitions.</p>
+            <p>Navigation bar displays cart icon with live count update as products are added or removed.</p>
+            <p>Clicking on the cart icon navigates to the cart page displaying all added products dynamically.</p>
+            <p>Structured code in MVC pattern to separate models, views, and controllers for maintainability.</p>
+            <p>Used modular JavaScript functions for dynamic rendering and cart operations.</p>
+            <p>Optimized API calls and DOM updates for faster loading and performance.</p>
+            <p>Implemented toast notifications and alerts to improve user interaction and feedback.</p>
+            <p>Cross-browser compatibility ensured for modern browsers like Chrome, Firefox, and Edge.</p>
+            <p>Clean and maintainable code for future scalability.</p>
+            <p>This project demonstrates real-world e-commerce functionality including dynamic rendering, cart
+              management, user authentication, and persistent storage.</p>
+            <p>Ideal for demonstrating skills in frontend development, API integration, dynamic UI, and MVC
+              architecture.</p>
+
+          </div>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>MVC Pattern</span>
+
+          </div>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/new-e-commerce/login.html" target="_blank" class="btn live">Live Demo</a>
+            <a href="https://github.com/subhashprajapati1199/new-e-commerce" target="_blank" class="btn github">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+  </section>
+
+
+
+  <!--------------------------------------- Contact -------------------------------------->
+
+  <section id="contact">
+    <div class="contact-container">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="contact-subtitle">Feel free to reach out for collaborations or just a friendly hello 👋</p>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your Email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Subject" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+
+  <!---------------------------- Footer Section----------------------- -->
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-left">
+        <h3>Subhash</h3>
+        <p>Frontend Developer | Software Engineer Aspirant</p>
+      </div>
+
+      <div class="footer-center">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-right">
+        <a href="#" aria-label="GitHub">🐙</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+        <a href="#" aria-label="Instagram">📸</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Subhash | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
